@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEMPPAAT Academy - For Human Excellence</title>
+    <meta name="description" content="LEMPPAAT Academy is a future-focused learning platform dedicated to empowering individuals through education, skill development, innovation, emerging technologies, and human excellence.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#home" class="logo-link" id="logo-link">
+                <img src="logo.png" alt="LEMPPAAT Academy Logo" class="logo-img">
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+
+            <!-- Navigation Menu -->
+            <nav class="primary-navigation" id="primary-navigation">
+                <ul class="nav-menu" role="list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="about-us.html" class="nav-link">About Us</a></li>
+                    <li><a href="courses.html" class="nav-link">Courses</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="agency-application.html" class="nav-link">Franchise Application</a></li>
+                    <li><a href="contact.html" class="nav-btn">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+
+        <!-- Hero Slider Section (100% screen width and height) -->
+        <section class="hero-slider-section" id="home">
+            <div class="slider-container" id="hero-slider">
+                <!-- Slide 1 -->
+                <div class="slide active" style="background-image: url('hero1.jpg');">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content-wrapper">
+                        <div class="slide-content text-center">
+                            <h1 class="slide-title">For Human Excellence</h1>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="slide" style="background-image: url('hero2.jpg');">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content-wrapper">
+                        <div class="slide-content text-center">
+                            <h2 class="slide-title large">Engaging, Effective, and Accessible Learning</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="slide" style="background-image: url('hero3.jpg');">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content-wrapper">
+                        <div class="slide-content text-center">
+                            <h2 class="slide-title transition-text">Learn. Grow. Lead.</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Navigation Arrows -->
+            <button class="slider-arrow prev" id="slider-prev-btn" aria-label="Previous Slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="slider-arrow next" id="slider-next-btn" aria-label="Next Slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+
+            <!-- Slider Navigation Dots -->
+            <div class="slider-dots" id="slider-dots-container">
+                <button class="slider-dot active" data-slide="0" aria-label="Go to Slide 1"></button>
+                <button class="slider-dot" data-slide="1" aria-label="Go to Slide 2"></button>
+                <button class="slider-dot" data-slide="2" aria-label="Go to Slide 3"></button>
+            </div>
+        </section>
+
+            <!-- Welcome Intro Section -->
+            <section class="welcome-intro-section py-section" id="welcome-intro">
+                <div class="container">
+                    <div class="welcome-grid">
+                        <div class="welcome-image-wrapper scroll-reveal">
+                            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=800" alt="LEMPPAAT Academy Leadership and Human Excellence" class="welcome-image">
+                        </div>
+                        <div class="welcome-content scroll-reveal text-left">
+                            <span class="section-tag">LEMPPAAT ACADEMY</span>
+                            <h2 class="section-title">For Human Excellence</h2>
+                            <div class="welcome-paragraphs">
+                                <p class="welcome-text highlight-text">LEMPPAAT Academy, a division of ROBOTASTY INTERNATIONAL PVT. LTD., is a future-focused learning platform dedicated to empowering individuals through education, skill development, innovation, and emerging technologies.</p>
+                                <p class="welcome-text">We provide learning opportunities that support academic excellence, competitive exam preparation, personal growth, professional development, and future-ready skills.</p>
+                                <p class="welcome-text">By combining education with technology-driven, smart, and easy learning methodologies, we help make learning more engaging, effective, and accessible for learners of all ages.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Focus Areas Section -->
+        <section class="focus-areas-section py-section" id="focus-areas">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Empowerment &amp; Support</span>
+                    <h2 class="section-title">Our Focus Areas</h2>
+                </div>
+                <div class="focus-grid">
+                    <!-- Card 1 -->
+                    <div class="focus-card scroll-reveal">
+                        <div class="focus-icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="focus-icon"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                        </div>
+                        <h3 class="focus-card-title">Academic Education &amp; Learning Support</h3>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="focus-card scroll-reveal">
+                        <div class="focus-icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="focus-icon"><circle cx="12" cy="12" r="10"/><path d="m10 15 5-3-5-3v6Z"/></svg>
+                        </div>
+                        <h3 class="focus-card-title">Competitive Exam Preparation</h3>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="focus-card scroll-reveal">
+                        <div class="focus-icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="focus-icon"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3 class="focus-card-title">Skill Development &amp; Leadership Training</h3>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="focus-card scroll-reveal">
+                        <div class="focus-icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="focus-icon"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                        </div>
+                        <h3 class="focus-card-title">Professional &amp; Career Development</h3>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="focus-card scroll-reveal">
+                        <div class="focus-icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="focus-icon"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                        <h3 class="focus-card-title">Artificial Intelligence, Robotics &amp; Emerging Technologies</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about-section py-section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content scroll-reveal text-left">
+                        <span class="section-tag">Who We Are</span>
+                        <h2 class="section-title">About Us</h2>
+                        <p class="about-text font-semibold">LEMPPAAT Academy is a learning and development platform committed to personality development, skill development, education, innovation, Artificial Intelligence (AI), Robotics, Virtual Reality (VR), advanced technologies, and human excellence.</p>
+                        <p class="about-text">Integrating knowledge, skills, values, and emerging technologies, the Academy creates meaningful learning experiences that empower individuals and communities to realize their fullest potential.</p>
+                        <p class="about-text">Supported by a dedicated team of professionals, researchers, strategists, trainers, and industry experts, LEMPPAAT Academy promotes education, counselling, and development initiatives through a strong research-based and grassroots learning approach.</p>
+                        <a href="about-us.html" class="btn btn-primary" id="about-readmore-btn">Read More</a>
+                    </div>
+                    <div class="about-image-wrapper scroll-reveal">
+                        <img src="about_us.png" alt="Collaborative modern learning at LEMPPAAT Academy" class="about-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section class="courses-section py-section" id="courses">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Empower Your Future</span>
+                    <h2 class="section-title">Available &amp; Upcoming Courses</h2>
+                    <p class="section-intro">We provide both Offline and Online Courses.</p>
+                </div>
+                <div class="courses-grid">
+                    <!-- Course 1 -->
+                    <a href="courses.html#personality-skill" class="course-card scroll-reveal" id="course-card-1">
+                        <div class="course-image-container">
+                            <img src="course_personality_skill.png" alt="Personality &amp; Skill Development" class="course-image">
+                        </div>
+                        <div class="course-card-content">
+                            <h3 class="course-card-title">Personality &amp; Skill Development</h3>
+                            <span class="course-link-text">Explore Course <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                        </div>
+                    </a>
+                    
+                    <!-- Course 2 -->
+                    <a href="courses.html#academic-student" class="course-card scroll-reveal" id="course-card-2">
+                        <div class="course-image-container">
+                            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800" alt="Academic &amp; Student Development" class="course-image">
+                        </div>
+                        <div class="course-card-content">
+                            <h3 class="course-card-title">Academic &amp; Student Development</h3>
+                            <span class="course-link-text">Explore Course <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                        </div>
+                    </a>
+
+                    <!-- Course 3 -->
+                    <a href="courses.html#competitive-exam" class="course-card scroll-reveal" id="course-card-3">
+                        <div class="course-image-container">
+                            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80&w=800" alt="Competitive Exam Preparation" class="course-image">
+                        </div>
+                        <div class="course-card-content">
+                            <h3 class="course-card-title">Competitive Exam Preparation</h3>
+                            <span class="course-link-text">Explore Course <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                        </div>
+                    </a>
+
+                    <!-- Course 4 -->
+                    <a href="courses.html#sales-business" class="course-card scroll-reveal" id="course-card-4">
+                        <div class="course-image-container">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800" alt="Sales, Business &amp; Entrepreneurship" class="course-image">
+                        </div>
+                        <div class="course-card-content">
+                            <h3 class="course-card-title">Sales, Business &amp; Entrepreneurship</h3>
+                            <span class="course-link-text">Explore Course <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                        </div>
+                    </a>
+
+                    <!-- Course 5 -->
+                    <a href="courses.html#future-skills" class="course-card scroll-reveal" id="course-card-5">
+                        <div class="course-image-container">
+                            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800" alt="Future Skills &amp; Innovation Programs" class="course-image">
+                        </div>
+                        <div class="course-card-content">
+                            <h3 class="course-card-title">Future Skills &amp; Innovation Programs</h3>
+                            <span class="course-link-text">Explore Course <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Consultancy Services Section -->
+        <section class="services-section py-section" id="services">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Strategic Excellence</span>
+                    <h2 class="section-title">Consultancy Services</h2>
+                </div>
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <a href="services.html#political-consulting" class="service-card scroll-reveal" id="service-card-1">
+                        <div class="service-image-container">
+                            <img src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&q=80&w=800" alt="Political Consultancy" class="service-image">
+                        </div>
+                        <div class="service-card-content">
+                            <h3 class="service-card-title">Political Consultancy</h3>
+                            <span class="service-link-text">Read More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                        </div>
+                    </a>
+
+                    <!-- Service 2 -->
+                    <a href="services.html#business-architecture" class="service-card scroll-reveal" id="service-card-2">
+                        <div class="service-image-container">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="Business Architecture &amp; Transformation Consultancy" class="service-image">
+                        </div>
+                        <div class="service-card-content">
+                            <h3 class="service-card-title">Business Architecture &amp; Transformation Consultancy</h3>
+                            <span class="service-link-text">Read More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose-us-section py-section" id="why-choose-us">
+            <div class="container">
+                <div class="why-grid">
+                    <div class="why-content scroll-reveal text-left">
+                        <span class="section-tag">Our Value Proposition</span>
+                        <h2 class="section-title">Why Choose Us?</h2>
+                        <ul class="why-list" role="list">
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="list-check-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Proven Expertise in Political Consultancy</span>
+                            </li>
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="list-check-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Business Architecture &amp; Transformation Specialists</span>
+                            </li>
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="list-check-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Leadership-Centered Approach</span>
+                            </li>
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="list-check-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Strategic and Results-Oriented Solutions</span>
+                            </li>
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="list-check-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Customized Consulting Frameworks</span>
+                            </li>
+                            <li>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="list-check-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span>Sustainable Growth Focus</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="commitment-content scroll-reveal text-left">
+                        <span class="section-tag">Our Commitment</span>
+                        <p class="commitment-desc">We partner with leaders and organizations to create clarity, build capability, strengthen systems, and deliver lasting impact.</p>
+                        
+                        <div class="quote-container">
+                            <span class="quote-symbol">&#8220;</span>
+                            <blockquote class="commitment-quote">
+                                We Don't Just Consult. We Architect Transformation.
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Minimal Contact / Footer Section -->
+    <footer class="main-footer" id="contact">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <!-- Column 1: Brand & Tagline -->
+                <div class="footer-column">
+                    <a href="#home" class="footer-logo-link">
+                        <img src="logo.png" alt="LEMPPAAT Academy Logo" class="footer-logo">
+                    </a>
+                    <p class="footer-tagline">"Learning &bull; Excellence &bull; Leadership &bull; Success"</p>
+                </div>
+
+                <!-- Column 2: Office Address -->
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Office Address</h3>
+                    <p class="footer-address">
+                        <strong>LEMPPAAT Academy for Human Excellence</strong><br>
+                        Training &amp; Education Division of Robotasty International Pvt. Ltd.<br>
+                        Bose Nagar, Kadavanthara,<br>
+                        Kochi &ndash; 682020, Kerala, India
+                    </p>
+                </div>
+
+                <!-- Column 3: Contact Us -->
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Contact Us</h3>
+                    <div class="footer-contact-list">
+                        <a href="tel:+917012018819" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>+91 70120 18819</span>
+                        </a>
+                        <a href="mailto:lemppaatCC@gmail.com" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>lemppaatCC@gmail.com</span>
+                        </a>
+                        <a href="https://www.lemppaatacademy.com" target="_blank" rel="noopener noreferrer" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                            <span>www.lemppaatacademy.com</span>
+                        </a>
+                        <a href="https://maps.app.goo.gl/R28qiYc4uKEX1FNeA" target="_blank" rel="noopener noreferrer" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Google Maps Location</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 4: Connect & Social Media -->
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Connect</h3>
+                    <div class="footer-contact-list">
+                        <a href="https://wa.me/917012018819" target="_blank" rel="noopener noreferrer" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            <span>+91 70120 18819 (WhatsApp)</span>
+                        </a>
+                    </div>
+                    <div class="footer-social-links">
+                        <!-- Facebook -->
+                        <a href="https://www.facebook.com/lemppaat" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com/lem_ppaat/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+            
+            <div class="footer-bottom">
+                <p class="copyright-text">&copy; 2026 LEMPPAAT Academy. A division of ROBOTASTY INTERNATIONAL PVT. LTD. All rights reserved.</p>
+                <div class="footer-bottom-menu">
+                    <a href="#home">Home</a>
+                    <a href="about-us.html">About Us</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="services.html">Services</a>
+                    <a href="#contact">Contact</a>
+                    <a href="agency-application.html">Franchise Application</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - LEMPPAAT Academy</title>
+    <meta name="description" content="Get in touch with LEMPPAAT Academy. Reach us for course inquiries, consultancy services, or partnerships. Located in Kochi, Kerala, India.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="index.html#home" class="logo-link" id="logo-link">
+                <img src="logo.png" alt="LEMPPAAT Academy Logo" class="logo-img">
+            </a>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <!-- Navigation Menu -->
+            <nav class="primary-navigation" id="primary-navigation">
+                <ul class="nav-menu" role="list">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="about-us.html" class="nav-link">About Us</a></li>
+                    <li><a href="courses.html" class="nav-link">Courses</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="agency-application.html" class="nav-link">Franchise Application</a></li>
+                    <li><a href="contact.html" class="nav-btn active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Banner -->
+        <section class="about-hero-banner" style="background-image: url('hero2.jpg');">
+            <div class="about-hero-overlay"></div>
+            <div class="about-hero-content">
+                <h1 class="about-hero-title">Contact Us</h1>
+            </div>
+        </section>
+
+        <!-- Contact Intro -->
+        <section class="py-section" style="background-color: var(--bg-surface);">
+            <div class="container text-center">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Reach Out to LEMPPAAT Academy</h2>
+                <p class="section-intro" style="max-width: 700px; margin: 1rem auto 0;">Whether you have a question about our courses, consultancy services, or just want to say hello — our team is ready to respond. Fill in the form or reach us directly through any of the channels below.</p>
+            </div>
+        </section>
+
+        <!-- Contact Form + Info -->
+        <section class="py-section" style="background-color: var(--bg-dark);">
+            <div class="container">
+                <div class="contact-grid">
+
+                    <!-- Left: Contact Form -->
+                    <div class="contact-form-wrapper scroll-reveal">
+                        <h2 class="contact-form-title">Send Us a Message</h2>
+                        <p class="contact-form-subtitle">Fill in the form below and we'll get back to you as soon as possible — usually within 24 hours.</p>
+
+                        <form id="contact-form" action="https://formsubmit.co/lemppaatCC@gmail.com" method="POST">
+                            <!-- FormSubmit.co config -->
+                            <input type="hidden" name="_subject" value="New Enquiry - LEMPPAAT Academy Website">
+                            <input type="hidden" name="_template" value="table">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="hidden" name="_next" value="https://www.lemppaatacademy.com/thankyou.html">
+                            <!-- Honeypot spam trap -->
+                            <input type="text" name="_honey" style="display:none">
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-name">Full Name *</label>
+                                    <input type="text" id="contact-name" name="name" placeholder="Your full name" required autocomplete="name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-phone">Phone Number *</label>
+                                    <input type="tel" id="contact-phone" name="phone" placeholder="+91 00000 00000" required autocomplete="tel">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-email">Email Address *</label>
+                                <input type="email" id="contact-email" name="email" placeholder="youremail@example.com" required autocomplete="email">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-interest">I Am Interested In</label>
+                                <select id="contact-interest" name="interest">
+                                    <option value="" disabled selected>Select a topic</option>
+                                    <optgroup label="Courses">
+                                        <option value="personality-skill">Personality &amp; Skill Development</option>
+                                        <option value="academic">Academic &amp; Student Programs</option>
+                                        <option value="competitive-exam">Competitive Exam Preparation</option>
+                                        <option value="sales-business">Sales, Business &amp; Entrepreneurship</option>
+                                        <option value="future-skills">Future Skills &amp; Innovation</option>
+                                    </optgroup>
+                                    <optgroup label="Consultancy">
+                                        <option value="political">Political Consultancy</option>
+                                        <option value="business-arch">Business Architecture &amp; Transformation</option>
+                                    </optgroup>
+                                    <optgroup label="Other">
+                                        <option value="speaker">Keynote / Speaker Booking</option>
+                                        <option value="partnership">Partnership &amp; Collaboration</option>
+                                        <option value="general">General Inquiry</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-message">Your Message *</label>
+                                <textarea id="contact-message" name="message" placeholder="Tell us more about your inquiry or requirements..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-submit" id="btn-contact-submit">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                                Send Message
+                            </button>
+                        </form>
+
+                        <!-- Success Message (hidden by default) -->
+                        <div id="form-success" style="display:none; margin-top: 1.5rem; padding: 1.25rem 1.5rem; background-color: rgba(34,197,94,0.08); border: 1.5px solid rgba(34,197,94,0.25); border-radius: 12px; text-align: center;">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" style="display:block; margin: 0 auto 0.75rem;"><polyline points="20 6 9 17 4 12"/></svg>
+                            <p style="font-weight: 700; color: #15803d; font-family: var(--font-heading); font-size: 1.05rem;">Message sent successfully!</p>
+                            <p style="color: #166534; font-size: 0.95rem; margin-top: 0.35rem;">Thank you for reaching out. Our team will contact you shortly.</p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Info Cards -->
+                    <div class="contact-info-side scroll-reveal">
+
+                        <!-- Office Address -->
+                        <div class="contact-info-card">
+                            <h3 class="contact-info-card-title">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Office Address
+                            </h3>
+                            <div class="contact-info-items">
+                                <a href="https://maps.app.goo.gl/R28qiYc4uKEX1FNeA" target="_blank" rel="noopener noreferrer" class="contact-info-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                    <span>
+                                        <strong>LEMPPAAT Academy for Human Excellence</strong><br>
+                                        Training &amp; Education Division of<br>
+                                        Robotasty International Pvt. Ltd.<br>
+                                        Bose Nagar, Kadavanthara,<br>
+                                        Kochi &ndash; 682020, Kerala, India
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Phone & Email -->
+                        <div class="contact-info-card">
+                            <h3 class="contact-info-card-title">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 2H7a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                Phone &amp; Email
+                            </h3>
+                            <div class="contact-info-items">
+                                <a href="tel:+917012018819" class="contact-info-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 2H7a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                    <span>+91 70120 18819</span>
+                                </a>
+                                <a href="https://wa.me/917012018819" target="_blank" rel="noopener noreferrer" class="contact-info-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                                    <span>+91 70120 18819 (WhatsApp)</span>
+                                </a>
+                                <a href="mailto:lemppaatCC@gmail.com" class="contact-info-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                                    <span>lemppaatCC@gmail.com</span>
+                                </a>
+                                <a href="https://www.lemppaatacademy.com" target="_blank" rel="noopener noreferrer" class="contact-info-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                                    <span>www.lemppaatacademy.com</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="contact-info-card">
+                            <h3 class="contact-info-card-title">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                                Follow Us
+                            </h3>
+                            <div class="social-links-row">
+                                <a href="https://www.facebook.com/lemppaat" target="_blank" rel="noopener noreferrer" class="social-link-pill facebook" id="social-facebook">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                                    Facebook
+                                </a>
+                                <a href="https://www.instagram.com/lem_ppaat/" target="_blank" rel="noopener noreferrer" class="social-link-pill instagram" id="social-instagram">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                                    Instagram
+                                </a>
+                                <a href="https://wa.me/917012018819" target="_blank" rel="noopener noreferrer" class="social-link-pill whatsapp" id="social-whatsapp">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                                    WhatsApp
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Google Map Section -->
+        <section class="map-section" id="map">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Our Location</span>
+                    <h2 class="section-title">Find Us on the Map</h2>
+                    <p class="section-intro" style="margin-top: 0.75rem;">LEMPPAAT Academy is located at Bose Nagar, Kadavanthara, Kochi — Kerala, India.</p>
+                </div>
+                <div class="map-wrapper scroll-reveal">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.026297490842!2d76.29340687584014!3d9.9841673745927!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0873e6af0db8c1%3A0xad33a7c72db97fba!2sKadavanthara%2C%20Kochi%2C%20Kerala%20682020!5e0!3m2!1sen!2sin!4v1719661000000!5m2!1sen!2sin"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="LEMPPAAT Academy Location - Kadavanthara, Kochi"
+                    ></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section class="py-section" style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);">
+            <div class="container text-center">
+                <h2 class="section-title" style="color: #ffffff; margin-bottom: 1rem;">Ready to Begin Your Journey?</h2>
+                <p style="color: rgba(255,255,255,0.85); font-size: 1.1rem; margin-bottom: 2.5rem; max-width: 600px; margin-left: auto; margin-right: auto; margin-bottom: 2.5rem;">Whether it's a course, consultancy, or an inspiring collaboration — we are just a message away.</p>
+                <div style="display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://wa.me/917012018819" target="_blank" rel="noopener noreferrer" class="btn-primary" style="background-color: #25d366; border-color: #25d366; color: #fff; display: inline-flex; align-items: center; gap: 0.6rem; padding: 1rem 2rem; border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 1rem;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                        Chat on WhatsApp
+                    </a>
+                    <a href="tel:+917012018819" class="btn-primary" style="background-color: rgba(255,255,255,0.1); border: 2px solid rgba(255,255,255,0.4); color: #fff; display: inline-flex; align-items: center; gap: 0.6rem; padding: 1rem 2rem; border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 1rem;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 2H7a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Call Us Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-contact">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <a href="index.html#home" class="footer-logo-link">
+                        <img src="logo.png" alt="LEMPPAAT Academy Logo" class="footer-logo">
+                    </a>
+                    <p class="footer-tagline">"Learning &bull; Excellence &bull; Leadership &bull; Success"</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Office Address</h3>
+                    <p class="footer-address">
+                        <strong>LEMPPAAT Academy for Human Excellence</strong><br>
+                        Training &amp; Education Division of Robotasty International Pvt. Ltd.<br>
+                        Bose Nagar, Kadavanthara,<br>
+                        Kochi &ndash; 682020, Kerala, India
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Contact Us</h3>
+                    <div class="footer-contact-list">
+                        <a href="tel:+917012018819" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07a19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>+91 70120 18819</span>
+                        </a>
+                        <a href="mailto:lemppaatCC@gmail.com" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>lemppaatCC@gmail.com</span>
+                        </a>
+                        <a href="https://www.lemppaatacademy.com" target="_blank" rel="noopener noreferrer" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                            <span>www.lemppaatacademy.com</span>
+                        </a>
+                        <a href="https://maps.app.goo.gl/R28qiYc4uKEX1FNeA" target="_blank" rel="noopener noreferrer" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Google Maps Location</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Connect</h3>
+                    <div class="footer-contact-list">
+                        <a href="https://wa.me/917012018819" target="_blank" rel="noopener noreferrer" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            <span>+91 70120 18819 (WhatsApp)</span>
+                        </a>
+                    </div>
+                    <div class="footer-social-links">
+                        <a href="https://www.facebook.com/lemppaat" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/lem_ppaat/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <p class="copyright-text">&copy; 2026 LEMPPAAT Academy. A division of ROBOTASTY INTERNATIONAL PVT. LTD. All rights reserved.</p>
+                <div class="footer-bottom-menu">
+                    <a href="index.html#home">Home</a>
+                    <a href="about-us.html">About Us</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="agency-application.html">Franchise Application</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Form JS - Validation only, email handled by FormSubmit.co POST -->
+    <script src="script.js"></script>
+    <script>
+        const form = document.getElementById('contact-form');
+        const submitBtn = document.getElementById('btn-contact-submit');
+
+        // Spin animation for loading state
+        const spinStyle = document.createElement('style');
+        spinStyle.textContent = '@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}';
+        document.head.appendChild(spinStyle);
+
+        if (form) {
+            form.addEventListener('submit', function (e) {
+                const name    = document.getElementById('contact-name').value.trim();
+                const phone   = document.getElementById('contact-phone').value.trim();
+                const email   = document.getElementById('contact-email').value.trim();
+                const message = document.getElementById('contact-message').value.trim();
+
+                if (!name || !phone || !email || !message) {
+                    e.preventDefault();
+                    alert('Please fill in all required fields (Name, Phone, Email and Message).');
+                    return;
+                }
+
+                // Show sending state while FormSubmit.co processes the POST
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="animation:spin 1s linear infinite"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg> Sending...';
+            });
+        }
+    </script>
+</body>
+</html>

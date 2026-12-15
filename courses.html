@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - LEMPPAAT Academy</title>
+    <meta name="description" content="Explore our available and upcoming offline and online courses at LEMPPAAT Academy, spanning future skills, competitive exams, business, academics, and personality development.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="index.html#home" class="logo-link" id="logo-link">
+                <img src="logo.png" alt="LEMPPAAT Academy Logo" class="logo-img">
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+
+            <!-- Navigation Menu -->
+            <nav class="primary-navigation" id="primary-navigation">
+                <ul class="nav-menu" role="list">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="about-us.html" class="nav-link">About Us</a></li>
+                    <li><a href="courses.html" class="nav-link active">Courses</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="agency-application.html" class="nav-link">Franchise Application</a></li>
+                    <li><a href="contact.html" class="nav-btn">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+
+        <!-- Courses Hero Banner -->
+        <section class="about-hero-banner" style="background-image: url('hero3.jpg');">
+            <div class="about-hero-overlay"></div>
+            <div class="about-hero-content">
+                <h1 class="about-hero-title">Our Courses</h1>
+            </div>
+        </section>
+
+        <!-- Courses Catalog Section -->
+        <section class="courses-catalog-section py-section" id="catalog">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Explore Programs</span>
+                    <h2 class="section-title">Available &amp; Upcoming Courses</h2>
+                    <p class="section-intro" style="margin-bottom: 1rem;">Empower your personal, academic, and professional path with our custom-designed courses.</p>
+                    <p class="section-intro" style="margin-top: 0.5rem; font-weight: 700; color: var(--text-white);">We provide both Offline and Online Courses.</p>
+                </div>
+
+                <div class="courses-catalog-container">
+                    
+                    <!-- Category 1: Personality & Skill Development -->
+                    <div class="course-category-card scroll-reveal" id="personality-skill">
+                        <div class="category-intro-side">
+                            <div class="category-icon-badge">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <h3 class="category-title">Personality &amp; Skill Development</h3>
+                            <p class="category-desc">Transformational programs designed to sharpen communication, public speaking, cognitive abilities, and essential soft skills for lifelong growth.</p>
+                        </div>
+                        <div class="program-list-side">
+                            <ul class="programs-grid" role="list">
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Memory Development Crash Course</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Effective Public Speaking</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Skill Development Trainings</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Transformational Programs</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Soft Skills Development</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Academic & Student Development -->
+                    <div class="course-category-card scroll-reveal" id="academic-student">
+                        <div class="category-intro-side">
+                            <div class="category-icon-badge">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5A2.5 2.5 0 0 0 6.5 22H20M4 19.5V3.5A2.5 2.5 0 0 1 6.5 1h13.5v16H6.5a2.5 2.5 0 0 0-2.5 2.5z"/></svg>
+                            </div>
+                            <h3 class="category-title">Academic &amp; Student Development</h3>
+                            <p class="category-desc">Tailored curricular and strategic support structures designed to elevate performance across school, secondary, and higher education levels.</p>
+                        </div>
+                        <div class="program-list-side">
+                            <ul class="programs-grid" role="list">
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">School Level Programs</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Higher Secondary Programs</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Commerce &amp; Accounts Programs</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Higher Education Programs</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Career Guidance Programs</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: Competitive Exam Preparation -->
+                    <div class="course-category-card scroll-reveal" id="competitive-exam">
+                        <div class="category-intro-side">
+                            <div class="category-icon-badge">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                            </div>
+                            <h3 class="category-title">Competitive Exam Preparation</h3>
+                            <p class="category-desc">Structured, outcomes-based coaching modules addressing competitive entrance exams, language requirements, job placements, and logical assessments.</p>
+                        </div>
+                        <div class="program-list-side">
+                            <ul class="programs-grid" role="list">
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Entrance Examination Coaching</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Scholarship Examination Preparation</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Government Job Examination Support</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Aptitude &amp; Reasoning Skills</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Interview Preparation</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Career-Oriented Competitive Programs</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Foreign Language Studies</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 4: Sales, Business & Entrepreneurship -->
+                    <div class="course-category-card scroll-reveal" id="sales-business">
+                        <div class="category-intro-side">
+                            <div class="category-icon-badge">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                            </div>
+                            <h3 class="category-title">Sales, Business &amp; Entrepreneurship</h3>
+                            <p class="category-desc">Accelerate corporate performance, establish brands, build strategic sales pipelines, and scale trainer core networks with industry-proven frameworks.</p>
+                        </div>
+                        <div class="program-list-side">
+                            <ul class="programs-grid" role="list">
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Sales Training</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Business Development</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Entrepreneurship Programs</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Digital Marketing Fundamentals</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Social Media Marketing</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Personal Branding</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Business Growth Strategies</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Train The Trainer Program</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Category 5: Future Skills & Innovation Programs -->
+                    <div class="course-category-card scroll-reveal" id="future-skills">
+                        <div class="category-intro-side">
+                            <div class="category-icon-badge">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"/></svg>
+                            </div>
+                            <h3 class="category-title">Future Skills &amp; Innovation Programs</h3>
+                            <p class="category-desc">Immersive learning systems focused on advanced AI modeling, smart classroom architectures, robotics integrations, and virtual reality ecosystems.</p>
+                        </div>
+                        <div class="program-list-side">
+                            <ul class="programs-grid" role="list">
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Artificial Intelligence (AI)</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Generative AI Application</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">AI - Robotics Teachers</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Virtual Reality (VR) Classrooms</span>
+                                </li>
+                                <li class="program-item">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                    <span class="program-item-text">Augmented Reality (AR)</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Minimal Contact / Footer Section -->
+    <footer class="main-footer" id="contact">
+        <div class="container footer-container">
+            <div class="footer-grid">
+                <!-- Column 1: Brand & Tagline -->
+                <div class="footer-column">
+                    <a href="index.html#home" class="footer-logo-link">
+                        <img src="logo.png" alt="LEMPPAAT Academy Logo" class="footer-logo">
+                    </a>
+                    <p class="footer-tagline">"Learning &bull; Excellence &bull; Leadership &bull; Success"</p>
+                </div>
+
+                <!-- Column 2: Office Address -->
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Office Address</h3>
+                    <p class="footer-address">
+                        <strong>LEMPPAAT Academy for Human Excellence</strong><br>
+                        Training &amp; Education Division of Robotasty International Pvt. Ltd.<br>
+                        Bose Nagar, Kadavanthara,<br>
+                        Kochi &ndash; 682020, Kerala, India
+                    </p>
+                </div>
+
+                <!-- Column 3: Contact Us -->
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Contact Us</h3>
+                    <div class="footer-contact-list">
+                        <a href="tel:+917012018819" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>+91 70120 18819</span>
+                        </a>
+                        <a href="mailto:lemppaatCC@gmail.com" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>lemppaatCC@gmail.com</span>
+                        </a>
+                        <a href="https://www.lemppaatacademy.com" target="_blank" rel="noopener noreferrer" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                            <span>www.lemppaatacademy.com</span>
+                        </a>
+                        <a href="https://maps.app.goo.gl/R28qiYc4uKEX1FNeA" target="_blank" rel="noopener noreferrer" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Google Maps Location</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 4: Connect & Social Media -->
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Connect</h3>
+                    <div class="footer-contact-list">
+                        <a href="https://wa.me/917012018819" target="_blank" rel="noopener noreferrer" class="footer-contact-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="contact-icon"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            <span>+91 70120 18819 (WhatsApp)</span>
+                        </a>
+                    </div>
+                    <div class="footer-social-links">
+                        <!-- Facebook -->
+                        <a href="https://www.facebook.com/lemppaat" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com/lem_ppaat/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+            
+            <div class="footer-bottom">
+                <p class="copyright-text">&copy; 2026 LEMPPAAT Academy. A division of ROBOTASTY INTERNATIONAL PVT. LTD. All rights reserved.</p>
+                <div class="footer-bottom-menu">
+                    <a href="index.html#home">Home</a>
+                    <a href="about-us.html">About Us</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="services.html">Services</a>
+                    <a href="#contact">Contact</a>
+                    <a href="agency-application.html">Franchise Application</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

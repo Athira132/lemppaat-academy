@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - LEMPPAAT Academy</title>
+    <meta name="description" content="Thank you for contacting LEMPPAAT Academy. We have received your message and will get back to you shortly.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .thankyou-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #fff 0%, #fdfcff 60%, #f3f0fb 100%);
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .thankyou-card {
+            background: #ffffff;
+            border: 1px solid rgba(109, 40, 217, 0.1);
+            border-radius: 28px;
+            padding: 4rem 3.5rem;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(109, 40, 217, 0.07);
+            animation: slideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        .success-icon-ring {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(185,28,28,0.08) 0%, rgba(109,40,217,0.08) 100%);
+            border: 2px solid rgba(185,28,28,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            animation: popIn 0.5s 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        @keyframes popIn {
+            from { opacity: 0; transform: scale(0.5); }
+            to   { opacity: 1; transform: scale(1); }
+        }
+
+        .success-icon-ring svg {
+            color: #b91c1c;
+        }
+
+        .thankyou-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(185,28,28,0.06) 0%, rgba(109,40,217,0.06) 100%);
+            color: #b91c1c;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 0.4rem 1.1rem;
+            border-radius: 50px;
+            border: 1px solid rgba(185,28,28,0.15);
+            margin-bottom: 1.25rem;
+        }
+
+        .thankyou-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #1e1b4b;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .thankyou-subtitle {
+            font-size: 1.1rem;
+            color: #4b5563;
+            line-height: 1.7;
+            margin-bottom: 2.5rem;
+        }
+
+        .thankyou-divider {
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #b91c1c, #6d28d9);
+            border-radius: 2px;
+            margin: 0 auto 2.5rem;
+        }
+
+        .thankyou-info-row {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            background: #fdfcff;
+            border: 1px solid rgba(109,40,217,0.07);
+            border-radius: 14px;
+            padding: 1rem 1.5rem;
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        .thankyou-info-row svg {
+            color: #b91c1c;
+            flex-shrink: 0;
+        }
+
+        .thankyou-info-row span {
+            font-size: 0.95rem;
+            color: #4b5563;
+            line-height: 1.4;
+        }
+
+        .thankyou-info-row strong {
+            color: #1e1b4b;
+        }
+
+        .thankyou-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2.5rem;
+        }
+
+        .btn-go-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.875rem 2rem;
+            background: linear-gradient(135deg, #b91c1c 0%, #6d28d9 100%);
+            color: #ffffff;
+            font-family: 'Outfit', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-go-home:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(185,28,28,0.25);
+        }
+
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.875rem 2rem;
+            background: #25d366;
+            color: #ffffff;
+            font-family: 'Outfit', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(37,211,102,0.3);
+        }
+
+        .countdown-note {
+            font-size: 0.85rem;
+            color: #9ca3af;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 520px) {
+            .thankyou-card { padding: 3rem 1.75rem; }
+            .thankyou-title { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Thank You Content -->
+    <div class="thankyou-page">
+        <div class="thankyou-card">
+
+            <!-- Success Icon -->
+            <div class="success-icon-ring">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"/>
+                </svg>
+            </div>
+
+            <span class="thankyou-tag">Message Received</span>
+
+            <h1 class="thankyou-title">Thank You for<br>Reaching Out!</h1>
+
+            <div class="thankyou-divider"></div>
+
+            <p class="thankyou-subtitle">
+                Your message has been successfully sent to the LEMPPAAT Academy team. We appreciate you taking the time to connect with us.
+            </p>
+
+            <!-- Info Boxes -->
+            <div class="thankyou-info-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                </svg>
+                <span>Our team will get back to you within <strong>24 hours</strong> on business days.</span>
+            </div>
+
+            <div class="thankyou-info-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                <span>For immediate assistance, you can also reach us on <strong>WhatsApp: +91 70120 18819</strong></span>
+            </div>
+
+            <div class="thankyou-info-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <span>You can also email us directly at <strong>lemppaatCC@gmail.com</strong></span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="thankyou-actions">
+                <a href="index.html" class="btn-go-home">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    Back to Home
+                </a>
+                <a href="https://wa.me/917012018819" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    Chat on WhatsApp
+                </a>
+            </div>
+
+            <p class="countdown-note">You will be automatically redirected to the home page in <span id="countdown">10</span> seconds.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Auto-redirect countdown
+        let seconds = 10;
+        const countdownEl = document.getElementById('countdown');
+        const timer = setInterval(function () {
+            seconds--;
+            if (countdownEl) countdownEl.textContent = seconds;
+            if (seconds <= 0) {
+                clearInterval(timer);
+                window.location.href = 'index.html';
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
