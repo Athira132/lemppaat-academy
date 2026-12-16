@@ -67,14 +67,7 @@
                         <h2 class="contact-form-title">Send Us a Message</h2>
                         <p class="contact-form-subtitle">Fill in the form below and we'll get back to you as soon as possible — usually within 24 hours.</p>
 
-                        <form id="contact-form" action="https://formsubmit.co/lemppaatCC@gmail.com" method="POST">
-                            <!-- FormSubmit.co config -->
-                            <input type="hidden" name="_subject" value="New Enquiry - LEMPPAAT Academy Website">
-                            <input type="hidden" name="_template" value="table">
-                            <input type="hidden" name="_captcha" value="false">
-                            <input type="hidden" name="_next" value="https://www.lemppaatacademy.com/thankyou.html">
-                            <!-- Honeypot spam trap -->
-                            <input type="text" name="_honey" style="display:none">
+                        <form id="contact-form">
 
                             <div class="form-row">
                                 <div class="form-group">
@@ -328,33 +321,50 @@
         </div>
     </footer>
 
-    <!-- Form JS - Validation only, email handled by FormSubmit.co POST -->
+    <!-- Form JS - Validation & WhatsApp redirect -->
     <script src="script.js"></script>
     <script>
         const form = document.getElementById('contact-form');
-        const submitBtn = document.getElementById('btn-contact-submit');
-
-        // Spin animation for loading state
-        const spinStyle = document.createElement('style');
-        spinStyle.textContent = '@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}';
-        document.head.appendChild(spinStyle);
+        const formSuccess = document.getElementById('form-success');
 
         if (form) {
             form.addEventListener('submit', function (e) {
-                const name    = document.getElementById('contact-name').value.trim();
-                const phone   = document.getElementById('contact-phone').value.trim();
-                const email   = document.getElementById('contact-email').value.trim();
-                const message = document.getElementById('contact-message').value.trim();
+                e.preventDefault();
+
+                const name     = document.getElementById('contact-name').value.trim();
+                const phone    = document.getElementById('contact-phone').value.trim();
+                const email    = document.getElementById('contact-email').value.trim();
+                const interestEl = document.getElementById('contact-interest');
+                const interest = interestEl && interestEl.selectedIndex > 0
+                    ? interestEl.options[interestEl.selectedIndex].text
+                    : 'Not specified';
+                const message  = document.getElementById('contact-message').value.trim();
 
                 if (!name || !phone || !email || !message) {
-                    e.preventDefault();
                     alert('Please fill in all required fields (Name, Phone, Email and Message).');
                     return;
                 }
 
-                // Show sending state while FormSubmit.co processes the POST
-                submitBtn.disabled = true;
-                submitBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="animation:spin 1s linear infinite"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg> Sending...';
+                const waText =
+                    `*New Enquiry - LEMPPAAT Academy Website*\n\n` +
+                    `*Name:* ${name}\n` +
+                    `*Phone:* ${phone}\n` +
+                    `*Email:* ${email}\n` +
+                    `*Interested In:* ${interest}\n` +
+                    `*Message:* ${message}`;
+
+                const waUrl = 'https://wa.me/917012018819?text=' + encodeURIComponent(waText);
+                const win = window.open(waUrl, '_blank', 'noopener,noreferrer');
+                if (!win) {
+                    window.location.href = waUrl;
+                    return;
+                }
+
+                form.reset();
+                if (formSuccess) {
+                    formSuccess.style.display = 'block';
+                    formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }
             });
         }
     </script>

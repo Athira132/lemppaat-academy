@@ -142,13 +142,7 @@
                         <h2 class="contact-form-title">Franchise Application Form</h2>
                         <p class="contact-form-subtitle">Please fill out the enquiry form below, and our franchise development team will reach out to you.</p>
 
-                        <form id="agency-form" action="https://formsubmit.co/lemppaatCC@gmail.com" method="POST">
-                            <!-- FormSubmit config -->
-                            <input type="hidden" name="_subject" value="New Agency Application Enquiry">
-                            <input type="hidden" name="_template" value="table">
-                            <input type="hidden" name="_captcha" value="false">
-                            <input type="hidden" name="_next" value="https://www.lemppaatacademy.com/thankyou.html">
-                            <input type="text" name="_honey" style="display:none">
+                        <form id="agency-form">
 
                             <!-- Name -->
                             <div class="form-group">
@@ -307,7 +301,11 @@
             document.head.appendChild(spinStyle);
 
             if (form) {
+                const formSuccess = document.getElementById('form-success');
+
                 form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+
                     const name = document.getElementById('agency-name').value.trim();
                     const phone = document.getElementById('agency-phone').value.trim();
                     const whatsapp = document.getElementById('agency-whatsapp').value.trim();
@@ -317,14 +315,32 @@
                     const localbody = document.getElementById('agency-localbody').value.trim();
 
                     if (!name || !phone || !whatsapp || !address || !district || !state || !localbody) {
-                        e.preventDefault();
                         alert('Please fill out all fields.');
                         return;
                     }
 
-                    // Show sending state while FormSubmit.co processes the POST
-                    submitBtn.disabled = true;
-                    submitBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="animation:spin 1s linear infinite"><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="7.76" y2="7.76"/><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="7.76" y2="16.24"/><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"/></svg> Submitting...';
+                    const waText =
+                        `*New Franchise / Agency Application - LEMPPAAT Academy*\n\n` +
+                        `*Name:* ${name}\n` +
+                        `*Mobile Number:* ${phone}\n` +
+                        `*WhatsApp Number:* ${whatsapp}\n` +
+                        `*Address:* ${address}\n` +
+                        `*District:* ${district}\n` +
+                        `*State:* ${state}\n` +
+                        `*Panchayath / Municipality / Corporation:* ${localbody}`;
+
+                    const waUrl = 'https://wa.me/917012018819?text=' + encodeURIComponent(waText);
+                    const win = window.open(waUrl, '_blank', 'noopener,noreferrer');
+                    if (!win) {
+                        window.location.href = waUrl;
+                        return;
+                    }
+
+                    form.reset();
+                    if (formSuccess) {
+                        formSuccess.style.display = 'block';
+                        formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    }
                 });
             }
         });
