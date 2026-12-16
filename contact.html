@@ -321,50 +321,56 @@
         </div>
     </footer>
 
-    <!-- Form JS - Validation & WhatsApp redirect -->
+    <!-- Form JS - Validation & mailto submission -->
     <script src="script.js"></script>
     <script>
         const form = document.getElementById('contact-form');
+        const submitBtn = document.getElementById('btn-contact-submit');
         const formSuccess = document.getElementById('form-success');
 
         if (form) {
             form.addEventListener('submit', function (e) {
                 e.preventDefault();
 
-                const name     = document.getElementById('contact-name').value.trim();
-                const phone    = document.getElementById('contact-phone').value.trim();
-                const email    = document.getElementById('contact-email').value.trim();
+                const name       = document.getElementById('contact-name').value.trim();
+                const phone      = document.getElementById('contact-phone').value.trim();
+                const email      = document.getElementById('contact-email').value.trim();
                 const interestEl = document.getElementById('contact-interest');
-                const interest = interestEl && interestEl.selectedIndex > 0
+                const interest   = interestEl && interestEl.selectedIndex > 0
                     ? interestEl.options[interestEl.selectedIndex].text
                     : 'Not specified';
-                const message  = document.getElementById('contact-message').value.trim();
+                const message    = document.getElementById('contact-message').value.trim();
 
                 if (!name || !phone || !email || !message) {
                     alert('Please fill in all required fields (Name, Phone, Email and Message).');
                     return;
                 }
 
-                const waText =
-                    `*New Enquiry - LEMPPAAT Academy Website*\n\n` +
-                    `*Name:* ${name}\n` +
-                    `*Phone:* ${phone}\n` +
-                    `*Email:* ${email}\n` +
-                    `*Interested In:* ${interest}\n` +
-                    `*Message:* ${message}`;
+                if (submitBtn) submitBtn.disabled = true;
 
-                const waUrl = 'https://wa.me/917012018819?text=' + encodeURIComponent(waText);
-                const win = window.open(waUrl, '_blank', 'noopener,noreferrer');
-                if (!win) {
-                    window.location.href = waUrl;
-                    return;
-                }
+                const subject = 'New Website Enquiry – LEMPPAAT Academy';
+                const body =
+                    'New Website Enquiry - LEMPPAAT Academy\r\n\r\n' +
+                    'Full Name: ' + name + '\r\n' +
+                    'Phone Number: ' + phone + '\r\n' +
+                    'Email Address: ' + email + '\r\n' +
+                    'Interested In: ' + interest + '\r\n' +
+                    'Message:\r\n' + message;
+
+                const mailtoUrl =
+                    'mailto:lemppaatCC@gmail.com?subject=' +
+                    encodeURIComponent(subject) +
+                    '&body=' +
+                    encodeURIComponent(body);
+
+                window.location.href = mailtoUrl;
 
                 form.reset();
                 if (formSuccess) {
                     formSuccess.style.display = 'block';
                     formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
                 }
+                if (submitBtn) submitBtn.disabled = false;
             });
         }
     </script>

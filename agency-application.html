@@ -319,28 +319,33 @@
                         return;
                     }
 
-                    const waText =
-                        `*New Franchise / Agency Application - LEMPPAAT Academy*\n\n` +
-                        `*Name:* ${name}\n` +
-                        `*Mobile Number:* ${phone}\n` +
-                        `*WhatsApp Number:* ${whatsapp}\n` +
-                        `*Address:* ${address}\n` +
-                        `*District:* ${district}\n` +
-                        `*State:* ${state}\n` +
-                        `*Panchayath / Municipality / Corporation:* ${localbody}`;
+                    if (submitBtn) submitBtn.disabled = true;
 
-                    const waUrl = 'https://wa.me/917012018819?text=' + encodeURIComponent(waText);
-                    const win = window.open(waUrl, '_blank', 'noopener,noreferrer');
-                    if (!win) {
-                        window.location.href = waUrl;
-                        return;
-                    }
+                    const subject = 'New Franchise Application – LEMPPAAT Academy';
+                    const body =
+                        'New Franchise Application - LEMPPAAT Academy\r\n\r\n' +
+                        'Name: ' + name + '\r\n' +
+                        'Mobile Number: ' + phone + '\r\n' +
+                        'WhatsApp Number: ' + whatsapp + '\r\n' +
+                        'Address: ' + address + '\r\n' +
+                        'District: ' + district + '\r\n' +
+                        'State: ' + state + '\r\n' +
+                        'Panchayath / Municipality / Corporation: ' + localbody;
+
+                    const mailtoUrl =
+                        'mailto:lemppaatCC@gmail.com?subject=' +
+                        encodeURIComponent(subject) +
+                        '&body=' +
+                        encodeURIComponent(body);
+
+                    window.location.href = mailtoUrl;
 
                     form.reset();
                     if (formSuccess) {
                         formSuccess.style.display = 'block';
                         formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
                     }
+                    if (submitBtn) submitBtn.disabled = false;
                 });
             }
         });
