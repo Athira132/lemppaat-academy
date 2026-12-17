@@ -68,6 +68,7 @@
                         <p class="contact-form-subtitle">Fill in the form below and we'll get back to you as soon as possible — usually within 24 hours.</p>
 
                         <form id="contact-form">
+                            <input type="text" id="contact-honey" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
 
                             <div class="form-row">
                                 <div class="form-group">
@@ -122,8 +123,12 @@
                         <!-- Success Message (hidden by default) -->
                         <div id="form-success" style="display:none; margin-top: 1.5rem; padding: 1.25rem 1.5rem; background-color: rgba(34,197,94,0.08); border: 1.5px solid rgba(34,197,94,0.25); border-radius: 12px; text-align: center;">
                             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" style="display:block; margin: 0 auto 0.75rem;"><polyline points="20 6 9 17 4 12"/></svg>
-                            <p style="font-weight: 700; color: #15803d; font-family: var(--font-heading); font-size: 1.05rem;">Message sent successfully!</p>
-                            <p style="color: #166534; font-size: 0.95rem; margin-top: 0.35rem;">Thank you for reaching out. Our team will contact you shortly.</p>
+                            <p style="font-weight: 700; color: #15803d; font-family: var(--font-heading); font-size: 1.05rem;">Thank you! Your application has been submitted successfully.</p>
+                        </div>
+
+                        <!-- Error Message (hidden by default) -->
+                        <div id="form-error" style="display:none; margin-top: 1.5rem; padding: 1.25rem 1.5rem; background-color: rgba(220,38,38,0.08); border: 1.5px solid rgba(220,38,38,0.25); border-radius: 12px; text-align: center;">
+                            <p id="form-error-text" style="font-weight: 600; color: #b91c1c; font-size: 0.95rem; margin: 0;"></p>
                         </div>
                     </div>
 
@@ -321,16 +326,36 @@
         </div>
     </footer>
 
-    <!-- Form JS - Validation & mailto submission -->
+    <!-- Form JS - Validation & Resend API submission -->
     <script src="script.js"></script>
     <script>
         const form = document.getElementById('contact-form');
         const submitBtn = document.getElementById('btn-contact-submit');
         const formSuccess = document.getElementById('form-success');
+        const formError = document.getElementById('form-error');
+        const formErrorText = document.getElementById('form-error-text');
+        const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
+        let isSubmitting = false;
+
+        const spinStyle = document.createElement('style');
+        spinStyle.textContent = '@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}';
+        document.head.appendChild(spinStyle);
+
+        function showError(msg) {
+            if (formSuccess) formSuccess.style.display = 'none';
+            if (formError && formErrorText) {
+                formErrorText.textContent = msg;
+                formError.style.display = 'block';
+                formError.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            } else {
+                alert(msg);
+            }
+        }
 
         if (form) {
-            form.addEventListener('submit', function (e) {
+            form.addEventListener('submit', async function (e) {
                 e.preventDefault();
+                if (isSubmitting) return;
 
                 const name       = document.getElementById('contact-name').value.trim();
                 const phone      = document.getElementById('contact-phone').value.trim();
@@ -340,37 +365,55 @@
                     ? interestEl.options[interestEl.selectedIndex].text
                     : 'Not specified';
                 const message    = document.getElementById('contact-message').value.trim();
+                const honey      = document.getElementById('contact-honey') ? document.getElementById('contact-honey').value : '';
 
                 if (!name || !phone || !email || !message) {
-                    alert('Please fill in all required fields (Name, Phone, Email and Message).');
+                    showError('Please fill in all required fields (Name, Phone, Email and Message).');
                     return;
                 }
 
-                if (submitBtn) submitBtn.disabled = true;
-
-                const subject = 'New Website Enquiry – LEMPPAAT Academy';
-                const body =
-                    'New Website Enquiry - LEMPPAAT Academy\r\n\r\n' +
-                    'Full Name: ' + name + '\r\n' +
-                    'Phone Number: ' + phone + '\r\n' +
-                    'Email Address: ' + email + '\r\n' +
-                    'Interested In: ' + interest + '\r\n' +
-                    'Message:\r\n' + message;
-
-                const mailtoUrl =
-                    'mailto:lemppaatCC@gmail.com?subject=' +
-                    encodeURIComponent(subject) +
-                    '&body=' +
-                    encodeURIComponent(body);
-
-                window.location.href = mailtoUrl;
-
-                form.reset();
-                if (formSuccess) {
-                    formSuccess.style.display = 'block';
-                    formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                isSubmitting = true;
+                if (formError) formError.style.display = 'none';
+                if (formSuccess) formSuccess.style.display = 'none';
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="animation:spin 1s linear infinite"><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="7.76" y2="7.76"/><line x1="16.24" y1="16.24" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="7.76" y2="16.24"/><line x1="16.24" y1="7.76" x2="19.07" y2="4.93"/></svg> Sending...';
                 }
-                if (submitBtn) submitBtn.disabled = false;
+
+                try {
+                    const response = await fetch('/api/send-email', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            formType: 'contact',
+                            name,
+                            phone,
+                            email,
+                            interest,
+                            message,
+                            _honey: honey
+                        })
+                    });
+
+                    const result = await response.json().catch(() => ({}));
+                    if (!response.ok || !result.success) {
+                        throw new Error(result.error || 'Unable to send your enquiry right now. Please try again.');
+                    }
+
+                    form.reset();
+                    if (formSuccess) {
+                        formSuccess.style.display = 'block';
+                        formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    }
+                } catch (err) {
+                    showError(err.message || 'Network error. Please try again.');
+                } finally {
+                    isSubmitting = false;
+                    if (submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = originalBtnHtml;
+                    }
+                }
             });
         }
     </script>

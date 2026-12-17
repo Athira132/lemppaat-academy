@@ -1,0 +1,9 @@
+{
+  "name": "lemppaat-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LEMPPAAT Academy website with Resend email integration",
+  "dependencies": {
+    "resend": "^4.0.0"
+  }
+}
